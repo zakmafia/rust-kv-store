@@ -1,0 +1,18 @@
+[package]
+name = "kvstore"
+version = "0.1.0"
+edition = "2021"
+description = "High-performance in-memory key-value store with HTTP API, TTL, and persistence"
+
+[[bin]]
+name = "kvstore"
+path = "src/main.rs"
+
+[dependencies]
+axum       = "0.7"
+tokio      = { version = "1", features = ["full"] }
+serde      = { version = "1", features = ["derive"] }
+serde_json = "1"
+tower-http = { version = "0.5", features = ["cors", "trace"] }
+tracing    = "0.1"
+tracing-subscriber = "0.3"
